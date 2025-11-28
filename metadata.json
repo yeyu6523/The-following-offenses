@@ -1,0 +1,7 @@
+{
+  "name": "CyberHand Art HUD",
+  "description": "A real-time cyberpunk gesture art generator using MediaPipe and Canvas.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
